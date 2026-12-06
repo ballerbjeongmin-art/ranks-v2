@@ -1,0 +1,13 @@
+name: Ranks
+version: 1.2.0
+main: me.ranks.RanksPlugin
+api-version: '1.21'
+commands:
+  rank:
+    description: Ranks menu and admin panel
+    usage: /rank
+    aliases: [ranks]
+permissions:
+  ranks.admin:
+    description: Use the rank admin panel
+    default: op
